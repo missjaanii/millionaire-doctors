@@ -4,14 +4,14 @@ export const SITE_CONFIG = {
   description:
     "We help Medspas and aesthetic clinics in India 3X their revenue with AI-powered ads, video content, lead management, and sales training.",
   url: "https://millionairedoctors.in",
-  email: "hello@millionairedoctors.in",
-  phone: "+91-XXXXXXXXXX",
-  whatsappNumber: "91XXXXXXXXXX",
+  email: "contact@millionairedoctors.in",
+  phone: "+91-7605828874",
+  whatsappNumber: "917605828874",
   whatsappMessage:
     "Hi, I'm interested in growing my clinic's revenue. Can we talk?",
   calendlyUrl: "https://calendly.com/millionairedoctors/strategy-call",
   social: {
-    instagram: "https://instagram.com/millionairedoctors",
+    instagram: "https://instagram.com/millionairedoctors.in",
     youtube: "https://youtube.com/@millionairedoctors",
     linkedin: "https://linkedin.com/company/millionairedoctors",
     facebook: "https://facebook.com/millionairedoctors",
