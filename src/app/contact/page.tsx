@@ -54,7 +54,7 @@ export default function ContactPage() {
                     Send Us an Enquiry
                   </h2>
                   <p className="text-gray-600 mb-8">
-                    Tell us about your clinic and goals. We&apos;ll craft a
+                    Tell us about your clinic and goals. We will craft a
                     custom growth plan for you.
                   </p>
                   <ContactForm />
@@ -131,7 +131,7 @@ export default function ContactPage() {
                       <div>
                         <p className="text-sm text-gray-500">Location</p>
                         <p className="text-gray-900 font-medium">
-                          Mumbai, India
+                          Delhi, India
                         </p>
                         <p className="text-sm text-gray-500">
                           Serving clinics across India
